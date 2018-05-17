@@ -2,7 +2,7 @@
 
 #### _REST APIs and methods corresponds to a user story._
 
-User Story | REST                         | Facade Method        |
+User Story | REST                         | DataAccess/Facade    |
 -----------|------------------------------|----------------------|
 S1         | /api/book/city/:db/:city     | getBooksByCityName   |
 S2         | /api/city/:db/:title         | getCitiesByBookTitle |
